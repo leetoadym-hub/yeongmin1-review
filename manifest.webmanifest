@@ -1,0 +1,30 @@
+{
+ "name": "영민종합독해 1 Unit 01~50 복습",
+ "short_name": "영민종합독해 1 Unit 01~50",
+ "description": "상승공감영어학원 · 아름다운 영어강의 이영민 선생 영민종합독해 1 Unit 01~50 복습",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef1f6",
+ "theme_color": "#1d4e89",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
